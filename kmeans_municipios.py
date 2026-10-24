@@ -81,6 +81,13 @@ perfil = df.groupby(["CLUSTER", "GRUPO"]).agg(
 ).round(2)
 print(perfil)
 
+perfil1 = df.groupby(["CLUSTER", "GRUPO"]).agg(
+    municipios=("MUNICIPIO", "count"),
+    pib_per_capita_min=("PIB_PER_CAPITA", "min"),
+    medalhas_100mil_min=("MEDALHAS_POR_100MIL", "min")
+).round(2)
+print(perfil1)
+
 # 5. Visualização em 2D via PCA -----------------------------------------------
 pcs = PCA(n_components=2, random_state=42).fit_transform(X_scaled)
 plt.figure(figsize=(8, 6))
