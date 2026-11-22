@@ -1,0 +1,5 @@
+algoritmo,grupos,ruido_%,silhouette,davies_bouldin,ARI_vs_kmeans
+K-Means,4,0.0,0.347,1.082,1.0
+GMM,4,0.0,0.132,2.555,0.536
+Ward,4,0.0,0.23,1.296,0.35
+DBSCAN,2,4.3,0.452,0.726,0.074

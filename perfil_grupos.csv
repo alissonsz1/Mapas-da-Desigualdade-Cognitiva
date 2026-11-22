@@ -1,0 +1,5 @@
+CLUSTER,grupo,municipios,habitantes_med,pib_per_capita_med,hierarquia_med,medalhas_total,medalhas_por_municipio_med,medalhas_100mil_bruta_med,medalhas_100mil_suave_med,pct_privadas_media,pct_1_medalha,regiao_predominante,pct_regiao_predominante
+0,"G0: porte grande, renda alta, desempenho médio",194,241251.5,63271.7,4.0,5179,12.5,6.34,6.31,0.25,0.0,SUDESTE,0.51
+1,"G1: porte pequeno, renda média, desempenho médio",1031,12202.0,28058.02,1.0,1815,1.0,12.51,9.02,0.0,0.64,SUDESTE,0.36
+2,"G2: porte grande, renda média, desempenho baixo",493,55033.0,42951.52,3.0,1199,2.0,3.23,3.69,0.03,0.41,SUDESTE,0.41
+3,"G3: porte grande, renda média, desempenho baixo, maioria de medalhas de escolas privadas",114,61623.5,45320.12,3.0,265,2.0,3.14,3.48,0.78,0.4,SUDESTE,0.49
