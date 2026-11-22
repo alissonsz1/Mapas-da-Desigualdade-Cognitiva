@@ -1,0 +1,10 @@
+# Versões com que o notebook e o script foram executados e verificados (Python 3.12).
+# Os rótulos do K-Means podem variar em 1-2 municípios por cluster entre versões do scikit-learn/numpy.
+numpy==2.5.5
+pandas==3.1.1
+scikit-learn==1.9.1
+scipy==1.18.1
+matplotlib==3.11.2
+plotly==7.1.0
+openpyxl==3.1.5   # necessário para pd.read_excel
+# Para abrir o notebook: jupyter / ipykernel (qualquer versão recente)
